@@ -8,7 +8,7 @@ This project is designed to perform basic mathematical operations with a clean a
 
 ## 🚀 Live Demo
 
-🔗 **Live Demo:** Add your deployed website link here
+🔗 **Live Demo:** https://vipultiwaridec-blip.github.io/basic-calculator-/
 
 ---
 

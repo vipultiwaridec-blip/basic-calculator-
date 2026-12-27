@@ -24,7 +24,7 @@ function tokenize(input) {
         if (input[index] === '.') decimalCount += 1;
         index += 1;
       }
-      if (decimalCount > 1 || input.slice(start, index) = == '.') throw new Error('Invalid number');
+      if (decimalCount > 1 || input.slice(start, index) === '.') throw new Error('Invalid number');
       tokens.push(Number(input.slice(start, index)));
       continue;
     }
